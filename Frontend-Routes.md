@@ -13,7 +13,7 @@ The following routes are defined in the main component in `App`:
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/feed`
+* `/discover`
   * `SongIndex`
     * `SongIndexItem`
 * `/users/:userId`
