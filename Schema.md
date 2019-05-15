@@ -22,6 +22,7 @@
 |id|integer|not null, primary key|
 |title|string|not null|
 |artist_id|integer|not null, indexed, foreign_key|
+|genre|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * `artist_id` references `users`
