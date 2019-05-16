@@ -41,7 +41,7 @@
 * `user_id` references `users`
 * `song_id` references `songs`
 * index on `[:song_id, :user_id], unique: true`
-* index on `:user_id, unique: true`
+* index on `:user_id`
 
 // Don't need separate index for song_id because first index adds it already
 
